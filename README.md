@@ -29,4 +29,6 @@ Ročníkový projekt - Gabriel Šmída
 
 - Bohužel během vykonávání mi nedošlo že to lze využít jako projekt, proces jsem tedy nefotil/netočil ale naštěstí se mi podařilo najít schéma zapojení online.
 
-<img width="725" height="288" alt="2715916" src="https://github.com/user-attachments/assets/c395d9ac-579d-4bd7-8502-7286ad1db92b" />
+<img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
+- Citace:
+    - (odkaz na pdf Návod na použití od výrobce jedná se o lehce jiný termostat ale zapojení je stejné) https://www.kotelrychle.cz/user/related_files/concept_cthp90_n__vodkpou__it__a__dr__b___multi.pdf 
