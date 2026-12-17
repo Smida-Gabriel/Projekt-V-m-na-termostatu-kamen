@@ -8,18 +8,18 @@ Ročníkový projekt
 - Dočasné řešení - Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí vodního čerpadla.
 Obvod se skládal ze spínače na který byly naletovány dve drátky k propojení svorek zapojení termostatu aby bylo umožněno manuální sepnutí. Toto obejití bylo později při výměně odstraněno.
 - Výměna - postup:
-1, Odpojení od proudu
-2, Sundání starého termostatu z potrubí
-3, Rozebrání krytů starého i nového termostatu
-4, Změření starého termostatu zdali je pod proudem
-5, Odmontování drátů starého termostatu
-6, Zapojení drátů dle schématu (obvod se při dosáhnutí teploty buďto sepne nebo rozepne, vtomto případě sepne) do nového termostatu
-7, Namontování krytu 
-8, Zkouška zdali termostat funguje nastavením nižší teploty aby se sepnul zdali se sepne a spustí čerpadlo
-9, Očištění potrubí (pravděpodobně nenutný krok)
-10, Nanesení termální pasty na termální čidlo
-11, Upevnení na potrubí
-12, Úklid 
+- 1, Odpojení od proudu
+- 2, Sundání starého termostatu z potrubí
+- 3, Rozebrání krytů starého i nového termostatu
+- 4, Změření starého termostatu zdali je pod proudem
+- 5, Odmontování drátů starého termostatu
+- 6, Zapojení drátů dle schématu (obvod se při dosáhnutí teploty buďto sepne nebo rozepne, vtomto případě sepne) do nového termostatu
+- 7, Namontování krytu 
+- 8, Zkouška zdali termostat funguje nastavením nižší teploty aby se sepnul zdali se sepne a spustí čerpadlo
+- 9, Očištění potrubí (pravděpodobně nenutný krok)
+- 10, Nanesení termální pasty na termální čidlo
+- 11, Upevnení na potrubí
+- 12, Úklid 
 
 - Bezpečnost:
 před výměnou termostatu musí dojít k odpojení termostatu od el. proudu, tohoto šlo docílit několika způsoby: odpojení ze zásuvky, sepnutím jističe okrohu, nebo sepnutím Hlavního jističe.
