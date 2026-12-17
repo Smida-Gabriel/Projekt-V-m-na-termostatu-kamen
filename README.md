@@ -1,13 +1,14 @@
-# Projekt-Vymena-termostatu-kamen
+# Projekt-Vymena-termostatu-kotle
 Ročníkový projekt - Gabriel Šmída
-- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání.
+- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání a sepsání.
 - Děkuji google Geminy za příklad citace. 
 - Zdroje - Info od taťky a schéma zapojení z návodu od nového termostatu.
 - Cíl/Zadaní:
-  - Úkol od otce výměnit termostat od kamen
-- Diagnostika - X 
+  - Úkol od otce výměnit termostat od kotle
+- Diagnostika - Termostat po zahřátí termostatu na nastavenou teplotu pro sepnutí nedošlo k sepnutí kontaktu nerozběhlo se oběhové čerpadlo. Ověření napájecího napětí které bylo naměřeno že je. Odpojení termostatu od el. sítě.   
 - Dočasné řešení:
-   - Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí vodního čerpadla.
+   - Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí oběhového čerpadla.
+   - Přemostění spínacího kontaktu termostatu.
   - Obvod se skládal ze spínače na který byly naletovány dve drátky k propojení svorek zapojení termostatu aby bylo umožněno manuální sepnutí. Toto obejití bylo později při výměně odstraněno.
 - Výměna - postup:
    - 1, Odpojení od proudu
