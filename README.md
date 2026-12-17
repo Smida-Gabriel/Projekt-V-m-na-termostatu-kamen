@@ -1,6 +1,7 @@
 # Projekt-Vymena-termostatu-kamen
 Ročníkový projekt - Gabriel Šmída
-- Poděkování: Taťkovy za úkol a za informace k jeho dokončení a pozdějšího sepsání.
+- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání.
+- Děkuji google Geminy za příklad citace. 
 - Zdroje - Info od taťky a schéma zapojení z návodu od nového termostatu.
 - Cíl/Zadaní:
   - Úkol od otce výměnit termostat od kamen
@@ -29,6 +30,8 @@ Ročníkový projekt - Gabriel Šmída
 
 - Bohužel během vykonávání mi nedošlo že to lze využít jako projekt, proces jsem tedy nefotil/netočil ale naštěstí se mi podařilo najít schéma zapojení online.
 
-<img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
+- <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
 - Citace:
     - (odkaz na pdf Návod na použití od výrobce jedná se o lehce jiný termostat ale zapojení je stejné) https://www.kotelrychle.cz/user/related_files/concept_cthp90_n__vodkpou__it__a__dr__b___multi.pdf 
+    - Otec
+    - Geminy <img width="697" height="295" alt="citace geminy 1" src="https://github.com/user-attachments/assets/15e3c8ea-d4f6-446a-b389-479f5907bc09" />
