@@ -1,5 +1,5 @@
-# Projekt-V-m-na-termostatu-kamen
-Ročníkový projekt
+# Projekt-Vymena-termostatu-kamen
+Ročníkový projekt - Gabriel Šmída
 - Poděkování: Taťkovy za úkol a za informace k jeho dokončení a pozdějšího sepsání.
 - Zdroje - Info od taťky a schéma zapojení z návodu od nového termostatu.
 - Cíl/Zadaní:
