@@ -1,6 +1,6 @@
 # Projekt-Vymena-termostatu-kotle
 Ročníkový projekt - Gabriel Šmída
-- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání a sepsání.
+- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání a zkontrolování.
 - Děkuji google Geminy za příklad citace. 
 - Zdroje - Info od taťky a schéma zapojení z návodu od nového termostatu.
 - Cíl/Zadaní:
