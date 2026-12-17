@@ -28,3 +28,5 @@ Ročníkový projekt
    - Po sundání krytky je před začátkem manipulace s kabelem a svorkamy důležité se změřením multimetrem ujistit že zařízení je opravdu bez proudu.
 
 - Bohužel během vykonávání mi nedošlo že to lze využít jako projekt, proces jsem tedy nefotil/netočil a zpětně jse nepodařilo nají návod se schématem ale podařilo najít schéma zapojení online.
+
+<img width="725" height="288" alt="2715916" src="https://github.com/user-attachments/assets/c395d9ac-579d-4bd7-8502-7286ad1db92b" />
