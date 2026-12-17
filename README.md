@@ -6,8 +6,8 @@ Ročníkový projekt
   - Úkol od otce výměnit termostat od kamen
 - Diagnostika - X 
 - Dočasné řešení:
-- Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí vodního čerpadla.
-Obvod se skládal ze spínače na který byly naletovány dve drátky k propojení svorek zapojení termostatu aby bylo umožněno manuální sepnutí. Toto obejití bylo později při výměně odstraněno.
+   - Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí vodního čerpadla.
+  - Obvod se skládal ze spínače na který byly naletovány dve drátky k propojení svorek zapojení termostatu aby bylo umožněno manuální sepnutí. Toto obejití bylo později při výměně odstraněno.
 - Výměna - postup:
    - 1, Odpojení od proudu
    - 2, Sundání starého termostatu z potrubí
