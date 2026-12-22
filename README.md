@@ -1,16 +1,25 @@
 # Projekt-Vymena-termostatu-kotle
-Ročníkový projekt - Gabriel Šmída
-- Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání a zkontrolování.
-- Děkuji google Geminy za příklad citace. 
-- Zdroje - Info od taťky a schéma zapojení z návodu od nového termostatu.
-- Cíl/Zadaní:
+(zpracoval: Gabriel Šmída)
+##Poděkování:
+  - Děkuji taťkovy za udělení úkolu a za dodání informace k jeho vykonání a zkontrolování.
+
+##Zdroje a nástroje
+  - Info od taťky
+  - Schéma zapojení z návodu od nového termostatu
+  - Google Gemini
+
+##Cíl/Zadaní:
   - Úkol od otce výměnit termostat od kotle
-- Diagnostika - Termostat po zahřátí termostatu na nastavenou teplotu pro sepnutí nedošlo k sepnutí kontaktu nerozběhlo se oběhové čerpadlo. Ověření napájecího napětí které bylo naměřeno že je. Odpojení termostatu od el. sítě.   
-- Dočasné řešení:
+
+##Diagnostika
+   - Termostat po zahřátí termostatu na nastavenou teplotu pro sepnutí nedošlo k sepnutí kontaktu a nedošlo k rozběhu oběhového čerpadla. Ověření napájecího napětí které potvrzuje že termostat není odpojen a je pod proudem. Odpojení termostatu od el. sítě.
+
+##Dočasné řešení:
    - Aby se mohlo i přes to že je termostat rozbytý tak jsem nejdříve dostal za úkol vyrobyt a instalovat spínač pro obejití termostatu pro schopnost zapnutí oběhového čerpadla.
    - Přemostění spínacího kontaktu termostatu.
   - Obvod se skládal ze spínače na který byly naletovány dve drátky k propojení svorek zapojení termostatu aby bylo umožněno manuální sepnutí. Toto obejití bylo později při výměně odstraněno.
-- Výměna - postup:
+
+##Výměna
    - 1, Odpojení od proudu
    - 2, Sundání starého termostatu z potrubí
    - 3, Rozebrání krytů starého i nového termostatu
@@ -24,14 +33,15 @@ Ročníkový projekt - Gabriel Šmída
    - 11, Upevnení na potrubí
    - 12, Úklid 
 
-- Bezpečnost:
+#Bezpečnost:
    - před výměnou termostatu musí dojít k odpojení termostatu od el. proudu, tohoto šlo docílit několika způsoby: odpojení ze zásuvky, sepnutím jističe okrohu, nebo sepnutím Hlavního jističe.
    - V mém případě jelikož v době výměni jsem nevěděl že lze odpojit a dům má starou instalaci která ještě nění v rozvaděči plně popsaná jsem před začátken výměny "shodil" Hl. jistič.
    - Po sundání krytky je před začátkem manipulace s kabelem a svorkamy důležité se změřením multimetrem ujistit že zařízení je opravdu bez proudu.
-
-- Bohužel během vykonávání mi nedošlo že to lze využít jako projekt, proces jsem tedy nefotil/netočil ale naštěstí se mi podařilo najít schéma zapojení online.
-
 - <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
-- Citace:
+
+##Citace:
     - (odkaz na pdf Návodu na použití od výrobce jedná se o lehce jiný termostat ale zapojení je stejné)(v návodu THP90W a zapojovaný byl CTHP90W) https://www.kotelrychle.cz/user/related_files/concept_cthp90_n__vodkpou__it__a__dr__b___multi.pdf 
     - Geminy <img width="697" height="295" alt="citace geminy 1" src="https://github.com/user-attachments/assets/15e3c8ea-d4f6-446a-b389-479f5907bc09" />
+
+##Fotky/Obrázky:
+  - <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
