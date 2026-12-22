@@ -34,10 +34,9 @@
    - 12, Úklid 
 
 #Bezpečnost:
-   - před výměnou termostatu musí dojít k odpojení termostatu od el. proudu, tohoto šlo docílit několika způsoby: odpojení ze zásuvky, sepnutím jističe okrohu, nebo sepnutím Hlavního jističe.
-   - V mém případě jelikož v době výměni jsem nevěděl že lze odpojit a dům má starou instalaci která ještě nění v rozvaděči plně popsaná jsem před začátken výměny "shodil" Hl. jistič.
-   - Po sundání krytky je před začátkem manipulace s kabelem a svorkamy důležité se změřením multimetrem ujistit že zařízení je opravdu bez proudu.
-- <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
+   - před výměnou termostatu musí dojít k odpojení termostatu od el. proudu, tohoto šlo docílit několika způsoby: odpojení ze zásuvky, vypnutím jističe okrohu, nebo vypnitím Hlavního jističe.
+   - V mém případě jelikož v době výměny jsem nevěděl že lze odpojit a dům má starou instalaci která ještě nění v rozvaděči plně popsaná jsem před začátken výměny odpojil Hl. jistič.
+   - Po sundání krytu je před manipulací s kabely a svorkami důležité změřením multimetrem ověřit zdali je zařízení opravdu odpojeno proudu.
 
 ##Citace:
     - (odkaz na pdf Návodu na použití od výrobce jedná se o lehce jiný termostat ale zapojení je stejné)(v návodu THP90W a zapojovaný byl CTHP90W) https://www.kotelrychle.cz/user/related_files/concept_cthp90_n__vodkpou__it__a__dr__b___multi.pdf 
