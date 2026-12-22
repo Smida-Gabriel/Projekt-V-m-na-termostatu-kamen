@@ -47,7 +47,8 @@
 Teplota se snímá dotykem z povrchu pomocí kapilárního čidla; mechanická expanze ovládá přepínací kontakt bez potřeby externího napájení pro vlastní regulaci.
 ###Princip kapilárního čidla
   - Základem je kapilární tlak který vzniká zakřivením povrchu kapaliny v úzké trubici
-Schéma zapojení : <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
+- Schéma zapojení : <img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
+
 ##Citace:
     - (odkaz na pdf Návodu na použití od výrobce jedná se o lehce jiný termostat ale zapojení je stejné)(v návodu THP90W a zapojovaný byl CTHP90W) https://www.kotelrychle.cz/user/related_files/concept_cthp90_n__vodkpou__it__a__dr__b___multi.pdf 
     - Geminy <img width="697" height="295" alt="citace geminy 1" src="https://github.com/user-attachments/assets/15e3c8ea-d4f6-446a-b389-479f5907bc09" />
