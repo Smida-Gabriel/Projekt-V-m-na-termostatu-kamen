@@ -49,8 +49,6 @@ Teplota se snímá dotykem z povrchu pomocí kapilárního čidla; mechanická e
 ###Princip kapilárního čidla.
   - Základem je kapilární tlak který vzniká zakřivením povrchu kapaliny v úzké trubici.
 - Schéma zapojení :
-- <img width="4160" height="3120" alt="termostat rozměry" src="https://github.com/user-attachments/assets/5bceb2e9-3bb0-4350-848f-d1583e6b4474" />
-- <img width="4160" height="3120" alt="termostat foto" src="https://github.com/user-attachments/assets/c7e1a263-efb8-454d-83e2-b8742f11a397" />
 - <img width="4160" height="3120" alt="termostat schema" src="https://github.com/user-attachments/assets/cde11ad4-3ea1-4e05-aa5d-b9990b20092d" />
   - Svorka C – připojení fáze
   - Svorka 1 – normálně otevřený kontakt
