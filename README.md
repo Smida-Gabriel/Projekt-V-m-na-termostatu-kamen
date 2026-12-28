@@ -50,10 +50,13 @@ Teplota se snímá dotykem z povrchu pomocí kapilárního čidla; mechanická e
   - Základem je kapilární tlak který vzniká zakřivením povrchu kapaliny v úzké trubici.
 - Schéma zapojení :
 - <img width="4160" height="3120" alt="termostat rozměry" src="https://github.com/user-attachments/assets/5bceb2e9-3bb0-4350-848f-d1583e6b4474" />
-<img width="4160" height="3120" alt="termostat foto" src="https://github.com/user-attachments/assets/c7e1a263-efb8-454d-83e2-b8742f11a397" />
-<img width="4160" height="3120" alt="termostat schema" src="https://github.com/user-attachments/assets/cde11ad4-3ea1-4e05-aa5d-b9990b20092d" />
+- <img width="4160" height="3120" alt="termostat foto" src="https://github.com/user-attachments/assets/c7e1a263-efb8-454d-83e2-b8742f11a397" />
+- <img width="4160" height="3120" alt="termostat schema" src="https://github.com/user-attachments/assets/cde11ad4-3ea1-4e05-aa5d-b9990b20092d" />
+  - Svorka C – připojení fáze
+  - Svorka 1 – normálně otevřený kontakt
+  - Svorka 2 – normálně zavřený kontakt
+  - Zemnící svorka – připojení ochranného uzemnění
 
--<img width="354" height="82" alt="Snímek obrazovky 2026-12-17 182711" src="https://github.com/user-attachments/assets/46fd257a-dd68-447b-8b16-8a9a9646adf9" />
 ## Citace:
   - zapojení(v mém přídě jen termostat) https://www.youtube.com/watch?v=ZVEAs4xFprg
   - vzhled https://www.youtube.com/watch?v=8_7-8-RM_74
